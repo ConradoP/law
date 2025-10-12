@@ -15,7 +15,7 @@ A segurança é uma prioridade para nós. Se você descobrir uma vulnerabilidade
 ### 🔒 **Reporte Responsavelmente**
 
 1. **NÃO** crie uma issue pública sobre a vulnerabilidade
-2. Envie um email para: [seu-email@exemplo.com]
+2. Envie um email para: [opta.labs.ia@gmail.com]
 3. Inclua o máximo de detalhes possível:
    - Descrição da vulnerabilidade
    - Passos para reproduzir
