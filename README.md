@@ -9,7 +9,7 @@
 
 **Agente de IA jurídica completo com automação N8N para WhatsApp Business**
 
-[🚀 Instalação](#-instalação-rápida) • [📖 Documentação](#-documentação) • [🎯 Funcionalidades](#-funcionalidades-principais) • [🛠️ Tecnologias](#%EF%B8%8F-tecnologias-utilizadas)
+[🚀 Instalação](#-instalação-rápida) • [📖 Documentação](#-documentação) • [🎯 Funcionalidades](#-funcionalidades-principais) • [🛠️ Tecnologias](#%EF%B8%8F-tecnologias-utilizadas) • [💼 Casos de Uso](docs/CASOS-DE-USO.md)
 
 </div>
 
@@ -42,7 +42,7 @@
 
 ### 1️⃣ Clone e Configure
 ```bash
-git clone https://github.com/SEU_USUARIO/agente-dra-julia-advocacia.git
+git clone https://github.com/JeffersonMFti/agente-dra-julia-advocacia.git
 cd agente-dra-julia-advocacia
 ```
 
@@ -205,6 +205,6 @@ Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICE
 
 **Desenvolvido com ❤️ usando N8N, GPT-4 e muito código**
 
-[⭐ Star este projeto](https://github.com/SEU_USUARIO/agente-dra-julia-advocacia) se ele foi útil para você!
+[⭐ Star este projeto](https://github.com/JeffersonMFti/agente-dra-julia-advocacia) se ele foi útil para você!
 
 </div>
